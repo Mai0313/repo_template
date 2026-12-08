@@ -121,7 +121,7 @@ repos:
           - tomli
 
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v1.2.0
+    rev: v1.3.0
     hooks:
       - id: ty
         # ty checks the whole repo (src, tests, scripts), so its environment
